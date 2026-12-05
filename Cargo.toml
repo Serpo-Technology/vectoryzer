@@ -1,0 +1,16 @@
+[workspace]
+members = ["crates/vectoryzer-core", "crates/vectoryzer-cli"]
+resolver = "2"
+
+[workspace.package]
+version = "0.1.0"
+edition = "2024"
+license = "MIT"
+authors = ["Serpo Technology"]
+repository = "https://github.com/Serpo-Technology/vectoryzer"
+homepage = "https://github.com/Serpo-Technology/vectoryzer"
+
+[profile.release]
+opt-level = 3
+lto = "thin"
+codegen-units = 1

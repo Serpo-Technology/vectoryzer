@@ -1,0 +1,26 @@
+[package]
+name = "vectoryzer-cli"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+
+[[bin]]
+name = "vectoryzer"
+path = "src/main.rs"
+
+[dependencies]
+vectoryzer-core = { path = "../vectoryzer-core" }
+clap = "4.6"
+hyper = { version = "1", features = ["http1", "server"] }
+hyper-util = { version = "0.1", features = ["tokio", "http1", "server"] }
+http = "1"
+http-body-util = "0.1"
+bytes = "1"
+mime_guess = "2"
+tokio = { version = "1", features = ["rt-multi-thread", "macros", "net", "fs", "sync", "time"] }
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+uuid = { version = "1", features = ["v4"] }
+anyhow = "1"
+image = { version = "0.25", default-features = false, features = ["png", "jpeg", "webp", "gif", "bmp", "tiff", "ico"] }
+tiny-skia = "0.11"
